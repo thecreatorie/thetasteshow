@@ -29,7 +29,7 @@
   <link rel="preload" href="assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/barlow-condensed-700-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/yellowtail-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
   <script type="application/ld+json">
 [
  {
@@ -41,8 +41,9 @@
   "doorTime": "2027-01-27T19:00:00-08:00",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "description": "Pole artistry, burlesque, contortion, acrobatics and live variety, created and produced by Fawnia Mondey.",
+  "description": "TASTE The Show at Gipsy, hosted by MC Dinah Might, featuring Brenda, Quinton Lopez, Energy Ash, Nuvo Orléans, Dani Steel, Kendra Hagan and Alexandra Swaim. First come, first served seating.",
   "image": [
+   "https://tastetheshow.com/assets/img/taste-jan-27-flyer.jpg",
    "https://tastetheshow.com/assets/img/og.jpg"
   ],
   "location": {
@@ -62,15 +63,23 @@
    "name": "Fawnia Mondey",
    "url": "https://www.officiallyfawnia.com"
   },
-  "performer": {
-   "@type": "PerformingGroup",
-   "name": "TASTE The Show"
-  },
-  "url": "https://tastetheshow.com/#dates",
+  "performer": [
+   { "@type": "Person", "name": "Dinah Might", "description": "MC" },
+   { "@type": "Person", "name": "Brenda" },
+   { "@type": "Person", "name": "Quinton Lopez" },
+   { "@type": "Person", "name": "Energy Ash" },
+   { "@type": "Person", "name": "Nuvo Orléans" },
+   { "@type": "Person", "name": "Dani Steel" },
+   { "@type": "Person", "name": "Kendra Hagan" },
+   { "@type": "Person", "name": "Alexandra Swaim" }
+  ],
+  "url": "https://tastetheshow.com/shows/jan-27-2027/",
   "offers": {
    "@type": "Offer",
-   "url": "https://tastetheshow.com/#dates",
-   "availability": "https://schema.org/PreOrder",
+   "url": "https://gipsylasvegas.com/event/6b14606b5f4d6dea57efcb58",
+   "price": "30",
+   "priceCurrency": "USD",
+   "availability": "https://schema.org/InStock",
    "seller": {
     "@type": "Organization",
     "name": "Gipsy Nightclub"
@@ -404,14 +413,14 @@
           <article class="show" data-date="2027-01-27">
             <div class="show__date"><span class="show__dow">Wed</span><span class="show__day">27</span><span class="show__mon">Jan 2027</span></div>
             <div class="show__info">
-              <h3>TASTE The Show</h3>
+              <h3><a class="show__more" href="shows/jan-27-2027/">TASTE The Show</a></h3>
               <p class="show__venue">Gipsy Nightclub · 4605 Paradise Rd, Las Vegas, NV 89169</p>
-              <p class="show__times">Doors 7:00 PM · Show 8:00 PM – 9:30 PM</p>
+              <p class="show__times">Doors 7:00 PM · Show 8:00 PM – 9:30 PM · Tickets $30</p>
+              <p class="show__times">Hosted by MC Dinah Might with Brenda, Quinton Lopez, Energy Ash, Nuvo Orléans, Dani Steel, Kendra Hagan &amp; Alexandra Swaim</p>
             </div>
-            <div class="tiers">
-              <span class="tier is-soon" data-tier="ga" aria-disabled="true"><span class="tier__name">General Admission</span><span class="tier__note">Open seating</span><span class="tier__cta">Coming soon</span></span>
-              <span class="tier is-soon" data-tier="vip" aria-disabled="true"><span class="tier__name">VIP</span><span class="tier__note">Premium seats by the stage</span><span class="tier__cta">Coming soon</span></span>
-              <span class="tier is-soon" data-tier="table" aria-disabled="true"><span class="tier__name">Table</span><span class="tier__note">Reserved for your group</span><span class="tier__cta">Coming soon</span></span>
+            <div class="tiers tiers--two">
+              <a class="tier" data-tier="ga" href="https://gipsylasvegas.com/event/6b14606b5f4d6dea57efcb58" target="_blank" rel="noopener"><span class="tier__name">Tickets · $30</span><span class="tier__note">First come, first served seating</span><span class="tier__cta">Buy</span></a>
+              <a class="tier" data-tier="details" href="shows/jan-27-2027/"><span class="tier__name">Lineup &amp; details</span><span class="tier__note">MC Dinah Might + 7 performers</span><span class="tier__cta">See the show</span></a>
             </div>
           </article>
           <article class="show" data-date="2027-05-19">
@@ -625,6 +634,6 @@
   <a href="#dates" class="sticky-buy btn btn--primary" id="sticky-buy">Get Tickets</a>
 
 
-  <script src="assets/js/main.js?v=5" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>

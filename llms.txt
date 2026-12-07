@@ -1,11 +1,12 @@
 # TASTE The Show
 
-> TASTE The Show is a Las Vegas pole, burlesque, contortion and variety show created and produced by Fawnia Mondey. It returns in 2027 with three Wednesday-night shows at Gipsy Nightclub, 4605 Paradise Rd, Las Vegas, NV 89169. Doors 7:00 PM, show 8:00 PM to about 9:30 PM. Tickets are sold by Gipsy Nightclub (coming soon).
+> TASTE The Show is a Las Vegas pole, burlesque, contortion and variety show created and produced by Fawnia Mondey. It returns in 2027 with three Wednesday-night shows at Gipsy Nightclub, 4605 Paradise Rd, Las Vegas, NV 89169. Doors 7:00 PM, show 8:00 PM to about 9:30 PM. Tickets are sold by Gipsy Nightclub: January 27 tickets are on sale now, May and September tickets are coming soon.
 
 - Creator and producer: Fawnia Mondey, world-renowned pole icon and owner of Pole Fitness Studio, Las Vegas' legendary pole & aerial studio.
 - The show: sensual pole, sizzling burlesque, contortion & acrobatics, and dance & live variety.
 - 2027 dates (all Wednesdays): January 27, 2027; May 19, 2027; September 15, 2027.
-- Ticket tiers per show: General Admission (open seating), VIP (premium seats by the stage), Table (reserved for your group). Ticket sales are coming soon via Gipsy Nightclub.
+- Ticket tiers per show: General Admission (open seating), VIP (premium seats by the stage), Table (reserved for your group). Tickets are sold by Gipsy Nightclub. January 27 tickets are on sale (https://gipsylasvegas.com/event/6b14606b5f4d6dea57efcb58); May 19 and September 15 tickets are coming soon.
+- January 27, 2027 show: hosted by MC Dinah Might, featuring Brenda, Quinton Lopez, Energy Ash, Nuvo Orléans, Dani Steel, Kendra Hagan and Alexandra Swaim. Tickets $30, first come, first served seating; arrive early for food and drinks.
 - Bring cash for tipping the performers; change is available.
 - Instagram: @tastetheshow (https://www.instagram.com/tastetheshow/) — new dates are announced there first.
 
@@ -13,6 +14,7 @@
 
 - [Home page](https://tastetheshow.com/): the show, the night, tickets, venue and FAQ
 - [2027 shows and tickets](https://tastetheshow.com/#dates): dates, times and ticket tiers
+- [January 27, 2027 show](https://tastetheshow.com/shows/jan-27-2027/): lineup, times, $30 tickets
 - [Venue: Gipsy Nightclub](https://tastetheshow.com/#venue): 4605 Paradise Rd, Las Vegas, NV 89169
 - [FAQ](https://tastetheshow.com/#faq): cash and tipping, arrival time, buying tickets, ticket tiers, ticket questions
 - [Full text for AI assistants](https://tastetheshow.com/llms-full.txt)
