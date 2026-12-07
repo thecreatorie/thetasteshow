@@ -22,6 +22,11 @@ To turn one on, change the outer `<span>` into an `<a>` with the Gipsy link (rem
 <a class="tier" data-tier="ga" href="https://…gipsy link…" target="_blank" rel="noopener">…<span class="tier__cta">Buy</span></a>
 ```
 
+## Show pages
+
+A show can have its own page at `shows/<mon>-<day>-<year>/index.html` (for example `shows/jan-27-2027/`) with the flyer, lineup and ticket link.
+Copy an existing one, keep the `../../` asset paths, add it to `sitemap.xml`, and link the show's title and a "Lineup & details" button to it from `index.html`.
+
 ## Adding or changing shows
 
 Copy a `<article class="show" data-date="YYYY-MM-DD">` block and edit the date, times and links.

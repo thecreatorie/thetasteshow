@@ -11,7 +11,9 @@
     el.hidden = past;
     return !past;
   });
-  if (shows.length) {
+  if (!heroNext) {
+    // Single show pages have no hero badge or show list.
+  } else if (shows.length) {
     var d = new Date(shows[0].dataset.date + "T12:00:00");
     // index.html ships with the first show pre-rendered (no layout shift); only update if it changed.
     var next = "Next show: " + d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" }) + " · Gipsy Nightclub";
@@ -39,7 +41,7 @@
 
   // Floating mobile ticket button once the hero is scrolled past.
   var hero = document.querySelector(".hero");
-  if ("IntersectionObserver" in window && hero) {
+  if ("IntersectionObserver" in window && hero && stickyBuy) {
     new IntersectionObserver(function (entries) {
       stickyBuy.classList.toggle("is-visible", !entries[0].isIntersecting);
     }).observe(hero);
